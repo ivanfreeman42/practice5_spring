@@ -23,6 +23,7 @@ public class Main {
         DailyReport d = new DailyReport();
         d.generate();
 
-
+        MultiNotifier m = new MultiNotifier();
+        m.send();
     }
 }
